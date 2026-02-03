@@ -1,0 +1,5 @@
+{
+  "name": "English Reading Practice Master Quiz",
+  "description": "A comprehensive web-based quiz application for English reading practice, featuring multiple-choice, open-cloze, word-formation, and matching tasks strictly parsed from the source material.",
+  "requestFramePermissions": []
+}
